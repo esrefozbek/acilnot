@@ -1,0 +1,39 @@
+name: AcilNotAl
+description: "A new Flutter project."
+
+publish_to: "none" # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0" # Burayı güncelledik
+
+dependencies: # Bu satır doğru
+  intl: ^0.18.1
+
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path_provider: ^2.0.11
+  path: ^1.8.3
+  sqflite_common_ffi: ^2.3.0
+  get: ^4.6.5
+  font_awesome_flutter: ^10.7.0
+  loading_animations: ^2.2.0
+  readmore: ^2.2.0
+  cupertino_icons: ^1.0.2 # Bu satır genellikle vardır, ekledim.
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0 # Güncel ve önerilen sürümü kullandım
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/app_icon.png" # ikon dosyanın yolu
+
